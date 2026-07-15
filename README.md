@@ -1,17 +1,40 @@
-# Birhan Energies — Brent Crude Change Point Analysis (Interim Submission)
+# Brent Crude Oil Change Point Analysis Dashboard
 
-An enterprise-grade analysis applying Bayesian inference and time series modeling to detect structural break points in historical Brent crude oil prices (1987-2022) and map them to global geopolitical and macroeconomic events.
+An interactive dashboard analyzing structural breaks and regime shifts in Brent Crude Oil prices using Bayesian Change Point Detection.
 
-## Repository Layout
-Standard configuration matches project specification instructions:
-- `data/`: Houses raw historical prices and external researched event data sets.
-- `notebooks/`: Includes the core task 1 exploratory data analysis notebook (`task1_EDA.ipynb`).
-- `reports/`: Markdown and document variations of the initial data plan and analytical workflow.
-- `src/`, `scripts/`, `tests/`: Structural python assets prepared for downstream dashboard and model packaging tasks.
+## Tech Stack
+- **Backend:** Python, Flask, PyMC (Bayesian Inference)
+- **Frontend:** React, Recharts, CSS3
+- **Data:** Brent Crude Oil Price Dataset (1987-2022) & Geopolitical Events Log
 
-## Setup & Execution Instructions
-1. Clone this repository locally.
-2. Initialize and activate your python virtual environment (`venv`).
-3. Execute package collection configuration:
+## Setup and Running
+1. **Backend:**
    ```bash
-   pip install -r requirements.txt
+   cd dashboard
+   python -m venv venv
+   # Activate venv and install requirements
+   python app.py
+Frontend:
+
+Bash
+cd dashboard
+npm install
+npm start
+
+---
+
+### 4. Push to GitHub
+Now, save all your work and push it to your remote repository:
+
+```bash
+# Go to root directory
+cd C:\Users\lydia\Desktop\brent-oil-change-point-analysis\
+
+# Stage all files
+git add .
+
+# Commit with a clean message
+git commit -m "feat: complete interactive dashboard and API integration"
+
+# Push to main
+git push origin main
